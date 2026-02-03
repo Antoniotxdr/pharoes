@@ -1,0 +1,7 @@
+# git
+.git/
+
+# Python
+__pycache__/
+venv/
+*.pyc
